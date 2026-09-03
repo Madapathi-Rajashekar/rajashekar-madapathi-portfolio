@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "portfolio",
+      "runtimeExecutable": "/Users/mac/.openclaw/tools/node-v24.19.0/bin/npm",
+      "runtimeArgs": ["run", "dev", "--", "--port", "3111"],
+      "port": 3111
+    }
+  ]
+}
