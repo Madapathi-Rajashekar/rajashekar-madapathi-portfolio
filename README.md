@@ -4,7 +4,7 @@ A product portfolio: five case studies covering problem discovery, specification
 build and honest outcomes, plus an experience timeline, a downloadable CV and
 contact details. Available in English, German and French.
 
-Live site: _pending first deployment_
+Live site: https://madapathi-rajashekar.vercel.app
 
 ## Technology
 
